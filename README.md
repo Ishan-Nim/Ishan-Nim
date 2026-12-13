@@ -112,12 +112,17 @@ infra      linux · docker · kubernetes · caddy/nginx · powerdns · terraform
 
 ---
 
-## `// telemetry`
+## `// live`
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Ishan-Nim&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&include_all_commits=true&title_color=8a2be2&icon_color=8a2be2&bg_color=0d1117" alt="GitHub stats"/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ishan-Nim&layout=compact&theme=chartreuse-dark&hide_border=true&title_color=8a2be2&bg_color=0d1117&langs_count=8" alt="Top languages"/>
+<a href="https://github.com/Ishan-Nim/ai-intruder-pro">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=21&pause=900&duration=3200&color=00FF41&background=0D111700&center=true&vCenter=true&width=820&height=120&repeat=true&lines=%24+nmap+-sS+-Pn+--open+scope.authorized;%5B%2B%5D+attack+surface+mapped+%E2%80%94+7+hosts+live;%24+.%2Ffuzz+--target+api+--depth+deep;%5B%21%5D+anomaly+at+%2Fv1%2Fsession+%E2%80%94+digging;%5B%2B%5D+reproduced.+writing+it+up.;%24+whoami+%3E%3E+report.md+%26%26+patch+%26%26+verify" alt="terminal"/>
+</a>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Ishan-Nim/Ishan-Nim/output/snake.svg" alt="contribution snake" width="100%"/>
 
 </div>
 
